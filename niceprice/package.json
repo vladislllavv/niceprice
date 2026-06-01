@@ -1,0 +1,23 @@
+{
+  "name": "tg-payment-agent-mvp",
+  "version": "1.0.0",
+  "description": "Telegram Mini App MVP для приёма заявок на платежи в Китай (Alipay / WeChat Pay)",
+  "scripts": {
+    "dev": "concurrently \"node backend/server.js\" \"node bot/bot.js\"",
+    "start": "node backend/server.js",
+    "bot": "node bot/bot.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "telegraf": "^4.12.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
